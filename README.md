@@ -1,5 +1,3 @@
----
-
 # lnk_forge
 
 > A tiny Windows utility that forges `.lnk` shortcut files with a custom command, a camouflage icon, and an optional disguised extension. Built for red-team labs, CTF prep, and anyone who wants to understand how Windows shortcuts really work.
@@ -135,9 +133,6 @@ MIT. Do what you want, keep the notice, don't blame me.
 ## Contributing
 
 Issues and PRs welcome. If you find a Windows version where the `RunAsUser` patch misbehaves, open an issue with the LNK header dump and the Windows build number — that's the kind of bug report that gets fixed in an afternoon.
-
----
-
 *Built for the curious. Shipped with the lamp on.*
 
 ---
